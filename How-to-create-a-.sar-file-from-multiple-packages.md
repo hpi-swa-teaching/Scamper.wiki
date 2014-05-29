@@ -5,7 +5,7 @@ Insert this script into your Squeak workspace:
 
 
 sarName := 'Scamper-Release-X.X'.
-packages := 'HTML HTML-Tests Scamper-Core Scamper-Tests WebClient'.
+packages := 'HTML Scamper-Core Scamper-Tests WebClient'.
 preamble := String new.
 zip := ZipArchive new.
 mczStream := RWBinaryOrTextStream on: (String new: 10000).
