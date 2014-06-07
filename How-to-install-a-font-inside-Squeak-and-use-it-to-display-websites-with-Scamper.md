@@ -15,6 +15,10 @@
 2. Select the desired font and size.
 3. Apply your changes. Every **new** Scamper window will have this font for the menu, the website, ...
 
+# Uninstalling a font
+
+Run `TTCFont removeStyleName: '{Fontname}'` from your workspace and enter the font name you can find in `TextConstants keys`
+
 # Notes
 
 * In order to have more font sizes and better anti-aliasing, it may be necessary to convert the ttf to a bitmap format first. Squeak's standard font _DejaVu Sans_ is a bitmap (maybe as BDF - but I'm not sure).
