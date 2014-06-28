@@ -6,16 +6,20 @@ Insert this script into your Squeak workspace:
 
 sarName := 'Scamper-Release-X.X'.
 packages := 'HTML Scamper WebClient'.
+folder := 'Scamper'.
 preamble := String new.
 zip := ZipArchive new.
 mczStream := RWBinaryOrTextStream on: (String new: 10000).
 
+preamble := preamble,  '(self membersMatching: ''' , folder , ''' , FileDirectory slash , ''*.*'') do: [ :f | self
+    extractMember: f].'.
+
 packages substrings do: [ :package | 
-	workingCopy := MCWorkingCopy forPackage: (MCPackage new name: package).
-	version := workingCopy newVersion.
-	version fileOutOn: mczStream.
-	(zip addString: mczStream contents as: package , '.mcz') desiredCompressionLevel: 0.
-	preamble := preamble, String cr, 'self fileInMonticelloZipVersionNamed:''' , package , '.mcz''.'.
+    workingCopy := MCWorkingCopy forPackage: (MCPackage new name: package).
+    version := workingCopy newVersion.
+    version fileOutOn: mczStream.
+    (zip addString: mczStream contents as: package , '.mcz') desiredCompressionLevel: 0.
+    preamble := preamble, String cr, 'self fileInMonticelloZipVersionNamed:''' , package , '.mcz''.'.
 ].
 
 zip addString: preamble as: 'install/preamble'.
