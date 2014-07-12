@@ -1,4 +1,4 @@
-In the end of the Softwaretechnik project in summerterm 2014 at the Hasso-Plattner-Institute Potsdam, we presented our results:
+In the end of the Software-Engineering project in summerterm 2014 at the Hasso-Plattner-Institute Potsdam, we presented our results:
 
 [Presentation as PDF](files/Scamper Projektpräsentation.pdf)
 
