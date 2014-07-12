@@ -1,0 +1,5 @@
+In the end of the Softwaretechnik project in summerterm 2014 at the Hasso-Plattner-Institute Potsdam, we presented our results:
+
+[Presentation as PDF](files/Scamper Projektpräsentation.pdf)
+
+[Presentation as Powerpoint presentation](files/Scamper Projektpräsentation.pptx)
