@@ -1,1 +1,6 @@
 Welcome to the SWTI2014-Project-02 wiki!
+
+Scamper was one of the Softwaretechnik-projects during summerterm 2014 at HPI.
+
+To get startet, the next development team to be tasked with Scamper enhancements should read [[Scamper-project-presentation]], [[Resources-for-integration-tests-and-build-screenshots]] and [[How-to-create-a-.sar-file-from-multiple-packages]].
+Good issues to start with are alle issues with the [easy+-+start+here](https://github.com/SWTI2014/SWTI2014-Project-02/issues?labels=easy+-+start+here) label.
