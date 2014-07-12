@@ -3,3 +3,5 @@ In the end of the Softwaretechnik project in summerterm 2014 at the Hasso-Plattn
 [Presentation as PDF](files/Scamper Projektpräsentation.pdf)
 
 [Presentation as Powerpoint presentation](files/Scamper Projektpräsentation.pptx)
+
+The Website used for the release screenshots can be downloaded [here](files/ScamperDemopage.zip).
