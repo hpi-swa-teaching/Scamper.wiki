@@ -7,10 +7,11 @@
 ## Added features:
 
 - Support of CSS (color, style, font, basic box modeling)
+- Display text with the specified font family and colors
 - Better unicode support
 - Improved lists
-- Inheritance of (CSS) attributes
 - Tables
+- Inheritance of (CSS) attributes
 - Backgrounds (image, color)
 - Text decoration
 - Many bugfixes
