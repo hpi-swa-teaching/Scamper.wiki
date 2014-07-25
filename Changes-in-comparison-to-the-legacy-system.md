@@ -1,17 +1,17 @@
 # Most important changes to the legacy system
 
 - Integration of WebClient
-- Integration of HTMCSSValidatingParser as the new HTML-/CSS-Parser
-- Replacement of old HTML formatter (all in one big Morph with styles) with a new formatter that creates corresponding Morphs for the nodes in the parsing tree
+- Integration of HTMCSSValidatingParser as new HTML-/CSS-Parser
+- Replacement of the old HTML formatter (which put all HTML-DOM-nodes in one big Morph with styles) with a new formatter that creates a correspondig submorph-hierarchy for the HTML-DOM-nodes.
 
 ## Added features:
 
-- Support of CSS (color, style, font, basic box modeling)
-- Display text with the specified font family and colors
+- Support for Cascading Style Sheets
+- Inheritance of CSS attributes
+- Font formatting (color, style, family, decoration)
+- Backgrounds (image, color)
+- Basic Box Model support
 - Better unicode support
 - Improved lists
 - Tables
-- Inheritance of (CSS) attributes
-- Backgrounds (image, color)
-- Text decoration
 - Many bugfixes
