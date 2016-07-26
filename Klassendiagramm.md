@@ -8,9 +8,7 @@ WebPageMorph: stellt die derzeit geöffnete Website in der UI dar.
 
 HtmlGridlayout: definiert die LayoutPolicy, die bei der Anzeige von HTML-Elementen auf dem WebPageMorph genutzt wird.
 
-
 Htmlgridposition: stellt Informationen über die aktuelle Gridposition bereit.
-
 
 HtmlGridSpace: stellt Informationen über die HtmlGridSpaces bereit.
 
