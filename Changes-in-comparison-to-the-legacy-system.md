@@ -6,6 +6,8 @@
 
 ## Added features:
 
+- Bookmarks support
+- Multiple Tabs support
 - Support for Cascading Style Sheets
 - Inheritance of CSS attributes
 - Font formatting (color, style, family, decoration)
