@@ -7,21 +7,21 @@
 * `downloadFromUrlAsync: aUrl` Lädt und speichert das Dokument.
 * `displayDocument: mimeDocument` Prozessiert das Dokument und zeigt es dem User an.
 
-`addToBookmark`
+`addToBookmark` Speichert das aktuell angezeigte Dokument unter Lesezeichen.
 
-`openNewTab`
+`openNewTab` Öffnet einen neuen Tab, welcher die Startseite anzeigt.
 
 ## WebPageMorph
-`show`
-* `startDownloadingMorphState: morphs`
+`show` Öffnet das Dokument.
+* `startDownloadingMorphState: morphs` Lädt zusätzliche Inhalte, z.B. Bilder, nach.
 
 ## ScamperWorker
 ### class:
-`task: morphs from: aScamper`
+`task: morphs from: aScamper` Erstellt einen neuen Worker mit einem Task und einem Empfänger.
 
 ### instance:
-`start`
+`start` Startet die Aufgabe des Workers
 
 ## BrowserUrl
 ### class:
-`getlocalContentsforBrowser: aBrowser`
+`getlocalContentsforBrowser: aBrowser` Lädt Browser internes Dokument
