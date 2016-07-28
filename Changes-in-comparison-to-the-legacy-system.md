@@ -15,5 +15,7 @@
 - Basic Box Model support
 - Better unicode support
 - Improved lists
+- Improved scrolling
+- Improved form submitting
 - Tables
 - Many bugfixes
