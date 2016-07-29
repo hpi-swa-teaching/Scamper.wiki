@@ -2,11 +2,11 @@
 
 ![](https://raw.githubusercontent.com/HPI-SWA-Teaching/Scamper/dev/tests/classdiagram.png)
 
-# Beschreibung der Klassen: 
+# Class Descriptions: 
 
-Scamper: main class, responsible for moth of the functionality, e.g. download of websites, displaying on the UI and User Applications.
+**Scamper**: main class, responsible for moth of the functionality, e.g. download of websites, displaying on the UI and User Applications.
 
-WebPageMorph: displays the currently opened website in the UI.
+**WebPageMorph**: displays the currently opened website in the UI.
 
 HtmlGridlayout: defines the layout policy, that is used for displaying Html-Elements on the WebPageMorph.
 
