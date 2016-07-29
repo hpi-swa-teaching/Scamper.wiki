@@ -10,4 +10,6 @@ There are several ways to open Scamper:
 * Run `Scamper openOnUrl: 'http://google.com' asUrl` in the Workspace with any given URL, e.g. http://google.com.
 * Click on an URL which is displayed as HtmlInlineMorph.
 
+
+
 [changelog](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Changelog)
