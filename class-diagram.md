@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/HPI-SWA-Teaching/Scamper/dev/tests/classdiagram.PNG)
+![](https://raw.githubusercontent.com/HPI-SWA-Teaching/Scamper/dev/tests/classdiagram.png)
 
 Beschreibung der Klassen: 
 
