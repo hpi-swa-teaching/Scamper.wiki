@@ -14,13 +14,13 @@
 
 **HtmlGridSpace:** provides information on the Gridspaces.
 
-ScamperButton: button customized to fit into Scampers UI.
+**ScamperButton:** button customized to fit into Scampers UI.
 
-BrowserUrl: responsible for downloading internal websites
+**BrowserUrl:** responsible for downloading internal websites
 
-ScamperWorker: responsible for downloading elements, that aren't completly contained in the HtmlDocument of a website, e.g. download of pictures. This is done in the background. 
+**ScamperWorker:** responsible for downloading elements, that aren't completly contained in the HtmlDocument of a website, e.g. download of pictures. This is done in the background. 
 
-HtmlBlockMorph: provides a superclass, for the derived classes HtmlBodyMorph, HtmlDocumentMorph, 
+**HtmlBlockMorph:** provides a superclass, for the derived classes HtmlBodyMorph, HtmlDocumentMorph, 
 HtmlLinkMorph und HtmlTableMorph. They represent the HtmlDOMNodes and model the structure of a HtmlDocument as Morphs, that can be dislpayed on the WebPageMorph.
 
-HtmlInlineMorph: displays the text in HtmlDocuments as a TextMorph.
+**HtmlInlineMorph:** displays the text in HtmlDocuments as a TextMorph.
