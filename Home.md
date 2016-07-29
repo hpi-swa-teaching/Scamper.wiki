@@ -14,4 +14,4 @@ Scamper is a Web Browser for Squeak based on the WebClient. It was developed fro
 2. Check out the [changelog](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Changelog)
 3. Make yourself familiar with the [architecture](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Klassendiagramm), the most [important functions](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Important-functions) and the [collaboration of the different components](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Collaboration-of-Scamper,-WebpageMorph-and-ScamperWorker)
 4. Do you have new features in mind? Go ahead and help us developing Scamper. We are thankful for all support and ideas.
-5. Or get inspired by open [issues](https://github.com/HPI-SWA-Teaching/Scamper/issues). Simple task or marked as > easy start here ! 
+5. Or get inspired by open [issues](https://github.com/HPI-SWA-Teaching/Scamper/issues). Simple task or marked as "easy start here"! 
