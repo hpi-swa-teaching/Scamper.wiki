@@ -5,6 +5,11 @@ Scamper was one of the Software Engineering-projects during summerterm 2014 at [
 To get started, the next development team to be tasked with Scamper enhancements should read [[our presentation|Scamper-project-presentation]], [[thoughts to the automatic testing and screenshots|Resources-for-integration-tests-and-build-screenshots|]] ,[[the How-To for creating a release|How-to-create-a-.sar-file-from-multiple-packages]] and the [[class diagram|Klassendiagramm]].
 Good issues to start with are alle issues with the [easy - start here](https://github.com/SWTI2014/SWTI2014-Project-02/issues?labels=easy+-+start+here) label.
 
-# Welcome to the Scamper Wiki!
+# Welcome to the Scamper wiki!
 
-Scamper is a Web Browser for Squeak. It was developed successively from several teams as a part of the Software Engineering-project at [HPI](https://hpi.de).
+Scamper is a Web Browser for Squeak. It was developed from several successively working teams as a part of the Software Engineering-project at [HPI](https://hpi.de).
+
+## How to use this wiki:
+1. [Installation instructions and First steps](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Installation-Instructions-and-first-steps)
+2. Check out the [changelog](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Changelog)
+3. Make yourself familiar with the [architecture](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Klassendiagramm), the most [important functions](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Important-functions) and the [collaboration of the different components](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Collaboration-of-Scamper,-WebpageMorph-and-ScamperWorker)
