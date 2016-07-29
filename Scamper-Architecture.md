@@ -4,15 +4,15 @@
 
 # Class Descriptions: 
 
-**Scamper**: main class, responsible for moth of the functionality, e.g. download of websites, displaying on the UI and User Applications.
+**Scamper:** main class, responsible for moth of the functionality, e.g. download of websites, displaying on the UI and User Applications.
 
-**WebPageMorph**: displays the currently opened website in the UI.
+**WebPageMorph:** displays the currently opened website in the UI.
 
-HtmlGridlayout: defines the layout policy, that is used for displaying Html-Elements on the WebPageMorph.
+**HtmlGridlayout:** defines the layout policy, that is used for displaying Html-Elements on the WebPageMorph.
 
-Htmlgridposition: provides information on the current Gridposition.
+**Htmlgridposition:** provides information on the current Gridposition.
 
-HtmlGridSpace: provides information on the Gridspaces.
+**HtmlGridSpace:** provides information on the Gridspaces.
 
 ScamperButton: button customized to fit into Scampers UI.
 
