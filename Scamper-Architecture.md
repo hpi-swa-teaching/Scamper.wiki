@@ -1,6 +1,6 @@
 # Class Diagram
 
-![](https://raw.githubusercontent.com/HPI-SWA-Teaching/Scamper/dev/tests/classdiagram.png)
+![](https://raw.githubusercontent.com/HPI-SWA-Teaching/Scamper/dev/wikiImages/classdiagram.png)
 
 # Class Descriptions: 
 
