@@ -1,6 +1,6 @@
 # Welcome to the Scamper wiki!
 
-Scamper is a Web Browser for Squeak based on the WebClient. It was developed from several successively working teams as a part of the Software Engineering-project at [HPI](https://hpi.de).
+Scamper is a Web Browser for Squeak based on WebClient. It was developed from several successively working teams as a part of the Software Engineering-project at [HPI](https://hpi.de).
 
 ## How to use this wiki:
 1. [Installation instructions and first steps](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Installation-Instructions-and-first-steps)
