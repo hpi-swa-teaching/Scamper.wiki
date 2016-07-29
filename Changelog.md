@@ -10,5 +10,5 @@
 
 ## Improvements
 - Improved scrolling behavior
-- Improved from submitting
+- Improved form submitting
 - Many bugfixes
