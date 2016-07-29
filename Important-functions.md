@@ -1,6 +1,6 @@
 ## Scamper
 ### class:
-`open` Opens the starting page of Scamper
+`open` Opens Scamper and displays the starting page
 
 ### instance:
 `jumpToAbsoluteUrlAsync: urlText` Asynchronous request of a web document.
@@ -15,7 +15,7 @@
 `task: morphs from: aScamper` Creates a new ScamperWorker with a task and a recipient
 
 ### instance:
-`start` Starts ScamperWorker to work on the task.
+`start` Starts the ScamperWorker to work on the task.
 
 ## BrowserUrl
 ### class:
