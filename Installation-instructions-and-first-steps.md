@@ -1,7 +1,8 @@
 # Scamper Installation Instructions
-
-1. Drag the SAR file into Squeak, choose "Install SAR".
-2. Wait for the installation to finish.
+1. Create a directory called `Scamper`in your Squeak resources directory 
+2. Copy `fonts` and `scamper-icons` from `{SCAMPERROOT}/build-support/`into your Scamper source directory you created the step before.
+3. Drag the SAR file into Squeak, choose "Install SAR".
+4. Run `Scamper install` in the Workspace.
 
 # Using Scamper
 There are several ways to open Scamper:
