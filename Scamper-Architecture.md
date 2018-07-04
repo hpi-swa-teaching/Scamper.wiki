@@ -1,6 +1,6 @@
 # Class Diagram
 
-![](Scamper/Architekture/architecture.JPG)
+![](https://github.com/hpi-swa-teaching/Scamper/blob/develop/Architekture/architecture.JPG)
 
 # Class Descriptions: 
 
