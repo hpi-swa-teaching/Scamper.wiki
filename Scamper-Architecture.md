@@ -10,10 +10,6 @@
 
 **HtmlGridlayout:** defines the layout policy, that is used for displaying Html-Elements on the WebPageMorph.
 
-**Htmlgridposition:** provides information on the current Gridposition.
-
-**HtmlGridSpace:** provides information on the Gridspaces.
-
 **ScamperButton:** button customized to fit into Scampers UI.
 
 **BrowserUrl:** responsible for downloading internal websites
