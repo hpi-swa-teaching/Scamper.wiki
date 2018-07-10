@@ -4,7 +4,7 @@
 
 # Class Descriptions: 
 
-**Scamper:** main class, responsible for moth of the functionality, e.g. download of websites, displaying on the UI and User Applications.
+**Scamper:** main class, responsible for most of the functionality, e.g. download of websites, displaying on the UI and User Applications.
 
 **WebPageMorph:** displays the currently opened website in the UI.
 
