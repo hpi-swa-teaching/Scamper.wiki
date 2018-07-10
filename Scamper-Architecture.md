@@ -6,7 +6,7 @@
 
 **Scamper:** main class, responsible for most of the functionality, e.g. download of websites, displaying on the UI and User Applications.
 
-**WebClient:**
+**WebClient:** supports the Internet Workflow by ports, server and cookies
 
 **WebPageMorph:** displays the currently opened website in the UI.
 
