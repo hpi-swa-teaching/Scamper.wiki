@@ -23,6 +23,6 @@ HtmlLinkMorph und HtmlTableMorph. They represent the HtmlDOMNodes and model the 
 
 **HtmlBlockLayout:**
 
-**HTMLInlineLayout:**
+**HtmlInlineLayout:**
 
 **HtmlInlineMorph:** displays the text in HtmlDocuments as a TextMorph.
