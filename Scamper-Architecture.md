@@ -10,7 +10,7 @@
 
 **WebPageMorph:** displays the currently opened website in the UI.
 
-**HtmlDOMNode:**
+**HtmlDOMNode:** represents one node in the HTML Tree with its attributes and styles
 
 **CSSStylessheet:**
 
