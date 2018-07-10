@@ -10,6 +10,6 @@ Scamper is a Web Browser for Squeak based on WebClient. It was developed from se
 5. Do you have new features in mind? Go ahead and help us further developing Scamper. We are thankful for all support and new ideas.
 6. Or get inspired by open [issues](https://github.com/HPI-SWA-Teaching/Scamper/issues). Simple task or labeled as [easy - start here](https://github.com/SWTI2014/SWTI2014-Project-02/issues?labels=easy+-+start+here)!
 
-##FAQ
+## FAQ
 * [How to create a .sar file from multiple packages](https://github.com/HPI-SWA-Teaching/Scamper/wiki/How-to-create-a-.sar-file-from-multiple-packages)
 * [How to install a new font](https://github.com/HPI-SWA-Teaching/Scamper/wiki/How-to-install-a-font-inside-Squeak-and-use-it-to-display-websites-with-Scamper)
