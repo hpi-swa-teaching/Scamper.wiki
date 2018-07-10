@@ -1,29 +1,32 @@
 Insert this script into your Squeak workspace:
 
 ```smalltalk
-|packages sarName preamble|
-
-
-sarName := 'Scamper-Release-X.X'.
-packages := 'HTML Scamper WebClient'.
+| folder packages preamble |
+packages := #('Scamper' 'HTML' 'WebClient').
 folder := 'Scamper'.
-preamble := String new.
+
 zip := ZipArchive new.
-mczStream := RWBinaryOrTextStream on: (String new: 10000).
+packages do: [:package | | mczStream workingCopy version |
 
-preamble := preamble,  '(self membersMatching: ''' , folder , ''' , FileDirectory slash , ''*.*'') do: [ :f | self
-    extractMember: f].'.
-
-packages substrings do: [ :package | 
-    workingCopy := MCWorkingCopy forPackage: (MCPackage new name: package).
-    version := workingCopy newVersion.
-    version fileOutOn: mczStream.
-    (zip addString: mczStream contents as: package , '.mcz') desiredCompressionLevel: 0.
-    preamble := preamble, String cr, 'self fileInMonticelloZipVersionNamed:''' , package , '.mcz''.'.
+	mczStream := RWBinaryOrTextStream on: (String new: 10000).
+	workingCopy := MCWorkingCopy forPackage: (MCPackage new name: package).
+	version := workingCopy newVersion fileOutOn: mczStream.
+	(zip addString: mczStream contents as: package, '.mcz') desiredCompressionLevel: 0.
 ].
+zip addTree: Smalltalk imagePath match: [:e | e fullName startsWith:
+    Smalltalk imagePath , FileDirectory slash , folder].
 
+preamble := String streamContents: [:stream |  
+	packages do: [:package |
+	stream nextPutAll: 'self fileInMonticelloZipVersionNamed: '''.
+	stream nextPutAll: package.
+	stream nextPutAll:  '.mcz''.'.
+	stream cr.].
+	stream nextPutAll: '(self membersMatching: ''' , folder , FileDirectory slash , '*.*'') do: [ :f | self
+    extractMember: f].' ].
 zip addString: preamble as: 'install/preamble'.
-zip writeToFileNamed: sarName , '.sar'.
+
+zip writeToFileNamed: 'Scamper.sar'.
 ```
 
 Modify `packages` and `sarName` as needed, and run the script. Just `Accept` every single popup and wait for the script to finish.
