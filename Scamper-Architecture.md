@@ -12,17 +12,17 @@
 
 **HtmlDOMNode:** represents one node in the HTML Tree with its attributes and styles, which can be defined by CSS
 
-**CSSStylessheet:**
+**CSSStylessheet:** is the Class parsing a stylesheet belonging to a HTML
 
 **HtmlBlockMorph:** provides a superclass, for the derived classes HtmlBodyMorph, HtmlDocumentMorph, 
 HtmlLinkMorph und HtmlTableMorph. They represent the HtmlDOMNodes and model the structure of a HtmlDocument as Morphs, that can be dislpayed on the WebPageMorph.
 
-**LayoutPolicy:**
+**LayoutPolicy:** is a Parent of the different Layouting Policies for HTML, discribing certain displays of the nodes in space
 
 **HtmlGridlayout:** defines the layout policy, that is used for displaying Html-Elements on the WebPageMorph.
 
-**HtmlBlockLayout:**
+**HtmlBlockLayout:** defines the Layout Policy, that is used to display HTML-Elements in a vertical manner
 
-**HtmlInlineLayout:**
+**HtmlInlineLayout:** defines the Layout Policy, that is used to display HTML-Elements horizontally
 
 **HtmlInlineMorph:** displays the text in HtmlDocuments as a TextMorph.
