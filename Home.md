@@ -6,7 +6,7 @@ Scamper is a Web Browser for Squeak based on WebClient. It was developed from se
 1. Check out the [changelog](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Changelog)
 2. Make yourself familiar with [Scampers architecture](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Scamper-Architecture) and the most [important functions](https://github.com/HPI-SWA-Teaching/Scamper/wiki/Important-functions)
 3. Do you have new features in mind? Go ahead and help us further developing Scamper. We are thankful for all support and new ideas.
-4. Or get inspired by open [issues](https://github.com/HPI-SWA-Teaching/Scamper/issues). Simple task or labeled as [easy - start here](https://github.com/SWTI2014/SWTI2014-Project-02/issues?labels=easy+-+start+here)!
+4. Or get inspired by open [issues](https://github.com/HPI-SWA-Teaching/Scamper/issues). Simple task or labeled as [easy - start here](https://github.com/SWTI2014/SWTI2014-Project-02/issues?labels=easy+-+start+here)! If you're new to Scamper check out [hints](https://github.com/hpi-swa-teaching/Scamper/issues?labels=hints).
 
 ## FAQ
 * [How to create a .sar file from multiple packages](https://github.com/HPI-SWA-Teaching/Scamper/wiki/How-to-create-a-.sar-file-from-multiple-packages)
