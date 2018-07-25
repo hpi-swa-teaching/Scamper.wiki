@@ -12,7 +12,7 @@
 
 **HtmlDOMNode:** Represents one node in the DOM-Tree with its attributes and styles, which can be defined by CSS. It has a lot of different subclasses for specfic nodes, e.g. DIV, IMG, SPAN, etc.
 
-**CSSStylessheet:** is the Class parsing a stylesheet belonging to a HTML
+**CSSStylessheet:** Is the Class that contains CSS Style Rules
 
 **HtmlBlockMorph:** They graphically represent the HtmlDOMNodes, that can be dislpayed on the WebPageMorph. Provides a superclass, for the derived classes HtmlBodyMorph, HtmlDocumentMorph, HtmlLinkMorph und HtmlTableMorph. 
 
