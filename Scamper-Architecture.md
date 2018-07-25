@@ -14,7 +14,7 @@
 
 **CSSStylessheet:** Is the Class that contains CSS Style Rules
 
-**HtmlBlockMorph:** They graphically represent the HtmlDOMNodes, that can be dislpayed on the WebPageMorph. Provides a superclass, for the derived classes HtmlBodyMorph, HtmlDocumentMorph, HtmlLinkMorph und HtmlTableMorph. 
+**HtmlMorph:** They graphically represent the HtmlDOMNodes, that can be dislpayed on the WebPageMorph. Provides a superclass, for the derived classes HtmlBlockMorph, HtmlBodyMorph, HtmlDocumentMorph, HtmlLinkMorph und HtmlTableMorph. 
 
 **HtmlInlineMorph:** Graphically represents inline Elements in the DOM-Tree. All inline elements of one line are represented by the one, same HtmlInlineMorph.
 
