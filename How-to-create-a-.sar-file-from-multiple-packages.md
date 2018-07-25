@@ -26,7 +26,7 @@ preamble := String streamContents: [:stream |
     extractMember: f].' ].
 zip addString: preamble as: 'install/preamble'.
 
-zip writeToFileNamed: 'Scamper.sar'.
+zip writeToFileNamed: 'scamper.sar'.
 ```
 
 Modify `packages` as needed, and run the script. Just `Accept` every single popup and wait for the script to finish.
