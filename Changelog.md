@@ -5,8 +5,7 @@
 - Basic Implementation of CSS Layouting
 
 ## Added Features
-- Bookmarks support 
-- Multiple Tabs support
+- Bookmarks support
 - Added generic error pages
 
 ## Improvements
